@@ -1,16 +1,16 @@
-1.npm init
-2.npm i webpack
-3.cnpm i babel-cli -g
-4.新建文件：.babelrc
-5.配置.babelrc文件内容
+1# .npm init****
+2# .npm i webpack
+3# .cnpm i babel-cli -g
+4# .新建文件：.babelrc
+5# .配置.babelrc文件内容
   {
     "presets" : ['es2015'],
     "plugins" : []
   }
-5.安装预设： cnpm i --save-dev babel-preset-es2015
-6.安装loader : cnpm i style-loader css-loader --save-dev
-7.新建文件：webapck.config.js
-8.配置webapck.config.js
+6# .安装预设： cnpm i --save-dev babel-preset-es2015
+7# .安装loader : cnpm i style-loader css-loader --save-dev
+8# .新建文件：webapck.config.js
+9# .配置webapck.config.js
 var path = require('path');
 module.exports = {
 	entry: path.join(__dirname, 'index'),
@@ -27,7 +27,7 @@ module.exports = {
 		]
 	}
 };
-9.安装html-webpack-plugin: cnpm i html-weback-plugin --save-dev
+10# .安装html-webpack-plugin: cnpm i html-weback-plugin --save-dev
  配置html-webapck-plugin 
 var path = require('path');
 var HtmlWebpackPlugin = require('html-webpack-plugin');
@@ -52,6 +52,6 @@ module.exports = {
 		})
 	]
 };
-10.实时构建
+11# .实时构建
 cnpm i webpack-dev-server -g
 
